@@ -19,12 +19,10 @@ package uk.gov.hmrc.digitalpoststubs.controllers
 import org.scalatest.matchers.should.Matchers
 import org.scalatest.wordspec.AnyWordSpec
 import play.api.http.Status
-import play.api.test.Helpers._
+import play.api.test.Helpers.*
 import play.api.test.{FakeRequest, Helpers}
 
-class MicroserviceHelloWorldControllerSpec
-  extends AnyWordSpec
-     with Matchers:
+class MicroserviceHelloWorldControllerSpec extends AnyWordSpec with Matchers:
 
   private val fakeRequest = FakeRequest("GET", "/")
   private val controller  = new MicroserviceHelloWorldController(Helpers.stubControllerComponents())
